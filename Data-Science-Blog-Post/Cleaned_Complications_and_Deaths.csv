@@ -1,0 +1,21 @@
+Measure ID,Measure Name,National Rate,Number of Hospitals Worse,Number of Hospitals Same,Number of Hospitals Better,Number of Hospitals Too Few,Start Date,End Date
+COMP_HIP_KNEE,Rate of complications for hip/knee replacement patients,4.1,,,,,2023-04-01,2025-03-31
+Hybrid_HWM,Hybrid Hospital-Wide All-Cause Risk Standardized Mortality Rate,3.9,,,,,2024-07-01,2025-06-30
+ISCMR,Inpatient Surgical Complications Mortality Rate,50.15,272.0,1972.0,156.0,511.0,2023-07-01,2025-06-30
+MORT_30_AMI,Death rate for heart attack patients,11.9,,,,,2022-07-01,2025-06-30
+MORT_30_CABG,Death rate for CABG surgery patients,2.4,,,,,2022-07-01,2025-06-30
+MORT_30_COPD,Death rate for COPD patients,8.6,,,,,2022-07-01,2025-06-30
+MORT_30_HF,Death rate for heart failure patients,11.1,,,,,2022-07-01,2025-06-30
+MORT_30_PN,Death rate for pneumonia patients,15.2,,,,,2022-07-01,2025-06-30
+MORT_30_STK,Death rate for stroke patients,11.9,,,,,2023-07-01,2025-06-30
+PSI_03,Pressure ulcer rate,0.55,172.0,2848.0,39.0,55.0,2023-07-01,2025-06-30
+PSI_06,Iatrogenic pneumothorax rate,0.18,13.0,3081.0,0.0,27.0,2023-07-01,2025-06-30
+PSI_08,In-hospital fall-associated fracture rate,0.24,4.0,3091.0,1.0,25.0,2023-07-01,2025-06-30
+PSI_09,Postoperative hemorrhage or hematoma rate,2.25,21.0,2759.0,3.0,167.0,2023-07-01,2025-06-30
+PSI_10,Postoperative acute kidney injury requiring dialysis rate,1.56,14.0,2396.0,4.0,402.0,2023-07-01,2025-06-30
+PSI_11,Postoperative respiratory failure rate,8.15,80.0,2301.0,36.0,407.0,2023-07-01,2025-06-30
+PSI_12,Perioperative pulmonary embolism or deep vein thrombosis rate,3.31,62.0,2742.0,13.0,136.0,2023-07-01,2025-06-30
+PSI_13,Postoperative sepsis rate,4.89,48.0,2304.0,18.0,419.0,2023-07-01,2025-06-30
+PSI_14,Postoperative wound dehiscence rate,1.7,3.0,2436.0,0.0,419.0,2023-07-01,2025-06-30
+PSI_15,Abdominopelvic accidental puncture or laceration rate,1.04,22.0,2744.0,1.0,188.0,2023-07-01,2025-06-30
+PSI_90,CMS Medicare PSI 90: Patient safety and adverse events composite,1.0,154.0,2691.0,61.0,,2023-07-01,2025-06-30
